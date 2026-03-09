@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Starlink Data Bundles</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Starlink Kenya Bundles</h1>
+  <p>Fast Internet Packages</p>
+</header>
+
+<section class="packages">
+
+<div class="card">
+  <h2>10GB Package</h2>
+  <p>Ksh 100</p>
+  <button onclick="buy()">Buy Now</button>
+</div>
+
+<div class="card">
+  <h2>50GB Package</h2>
+  <p>Ksh 200</p>
+  <button onclick="buy()">Buy Now</button>
+</div>
+
+<div class="card">
+  <h2>Unlimited Package</h2>
+  <p>Ksh 500</p>
+  <button onclick="buy()">Buy Now</button>
+</div>
+
+</section>
+
+<footer>
+<p>Instant Activation | 24/7 Support</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
